@@ -27,7 +27,7 @@ public class CargaInicial {
                 return;
             }
             if (!senha.matches(UsuarioRequest.FORMATO_SENHA)) {
-                throw new IllegalStateException("Defina PIZZARIA_ADMIN_SENHA com 8 a 72 caracteres ASCII visíveis.");
+                throw new IllegalStateException("Se for definida, PIZZARIA_ADMIN_SENHA deve ter de 8 a 72 caracteres ASCII visíveis.");
             }
 
             Cliente exemplo = new Cliente();
