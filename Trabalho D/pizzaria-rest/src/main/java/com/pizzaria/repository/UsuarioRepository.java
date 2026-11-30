@@ -1,0 +1,15 @@
+package com.pizzaria.repository;
+
+import com.pizzaria.model.Perfil;
+import com.pizzaria.model.Usuario;
+import java.util.List;
+import java.util.Optional;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface UsuarioRepository extends JpaRepository<Usuario, Long> {
+
+    Optional<Usuario> findByLogin(String login);
+    boolean existsByLogin(String login);
+    List<Usuario> findByLoginContainingIgnoreCase(String login);
+    List<Usuario> findByPerfil(Perfil perfil);
+}
